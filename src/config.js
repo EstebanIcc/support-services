@@ -12,7 +12,7 @@ export function loadConfig() {
   return {
     port: Number(process.env.PORT) || 3000,
     gatewayApiKey: requireEnv("JELOU_GATEWAY_API_KEY"),
-    databaseBasicAuth: requireEnv("JELOU_DATABASE_BASIC_AUTH"),
+    databaseApiKey: requireEnv("JELOU_DATABASE_API_KEY"),
     defaultCompanyId: process.env.DEFAULT_COMPANY_ID ?? "5",
     defaultBotId:
       process.env.DEFAULT_BOT_ID ??

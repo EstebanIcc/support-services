@@ -1,5 +1,5 @@
 const GATEWAY_BASE = "http://gateway.jelou.ai/platform/v1";
-const API_BASE = "https://api.jelou.ai/v2";
+const API_BASE = "https://gateway.jelou.ai/platform/v2";
 
 /**
  * @param {object} opts
@@ -62,7 +62,7 @@ export async function fetchDatabaseRowsByTicket(ticketNumber, config) {
   const res = await fetch(url, {
     method: "GET",
     headers: {
-      Authorization: `Basic ${config.databaseBasicAuth}`,
+      "x-api-key": config.databaseApiKey,
     },
   });
 
