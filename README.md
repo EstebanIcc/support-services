@@ -38,7 +38,7 @@ Copy-Item .env.example .env
 Variables obligatorias:
 
 - `JELOU_GATEWAY_API_KEY`: API key para el gateway de reportes de correos.
-- `JELOU_DATABASE_BASIC_AUTH`: token Base64 para Authorization Basic (sin prefijo `Basic `).
+- `JELOU_DATABASE_API_KEY`: API key (header `x-api-key`) para `gateway.jelou.ai/platform/v2/databases/{id}/rows`.
 
 Variables opcionales:
 
@@ -129,4 +129,4 @@ Si ya tienes repo inicializado, omite `git init` y solo configura `remote`/`push
 
 - No subas `.env` al repositorio.
 - Rota credenciales si alguna vez se exponen.
-- Verifica que el token de `JELOU_DATABASE_BASIC_AUTH` no tenga el prefijo `Basic ` en el archivo `.env`.
+- Verifica que `JELOU_DATABASE_API_KEY` esté definida en el archivo `.env` (se envía en el header `x-api-key`).
